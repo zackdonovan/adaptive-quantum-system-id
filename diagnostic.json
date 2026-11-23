@@ -1,0 +1,39 @@
+{
+  "time_us": 88.0,
+  "maximum_shots": 16,
+  "prior_risk": 0.11562499999999984,
+  "oracle": {
+    "expected_terminal_risk": 0.09019156470809768,
+    "action": {
+      "kind": "ramsey",
+      "t": 1,
+      "phase": 1.5707963267948966
+    }
+  },
+  "choices": {
+    "greedy": {
+      "action": {
+        "kind": "ramsey",
+        "t": 1,
+        "phase": 1.5707963267948966
+      },
+      "expected_terminal_risk": 0.09138952512859998
+    },
+    "two_step_shortlist": {
+      "action": {
+        "kind": "ramsey",
+        "t": 1,
+        "phase": 1.5707963267948966
+      },
+      "expected_terminal_risk": 0.09138952512859998
+    },
+    "two_step_full": {
+      "action": {
+        "kind": "ramsey",
+        "t": 1,
+        "phase": 1.5707963267948966
+      },
+      "expected_terminal_risk": 0.09138952512859998
+    }
+  }
+}
