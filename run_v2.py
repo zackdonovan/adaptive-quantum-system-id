@@ -71,3 +71,5 @@ if __name__=='__main__':
         else:
             tasks=[(r,b,p,i) for r,b in zip(REGIMES,TEST_START) for p,i in POLICIES]
             report(list(ex.map(evaluated,tasks)))
+            from calibration import write_report
+            write_report(OUT, POLICIES, TEST_START, TEST_N)
